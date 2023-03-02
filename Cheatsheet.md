@@ -2,8 +2,8 @@ Chapter 1
 
 Event Operations:
 1) Union: $A \cup B = \{x:x \in A \;or\; x \in B\}$
-2) Intersection:  
-3) Complement: 
+2) Intersection: TODO
+3) Complement: TODO
 
 Event Relationships
 1) Contained: $A \subset B$ or $B \supset A$ i.e. $A$ subset $B$ or $B$ superset $A$
@@ -89,11 +89,10 @@ Probability Distribution
 - Continuous: $R_x$ is an interval or collection of intervals
 
 Probability Mass Function (pmf) [Discrete]
-- $f(x) = 
-\begin{cases}
+$$f(x) = \begin{cases}
     P(X = x), & for\; x \in R_x \\
     0, & for\; x \not\in R_x
-\end{cases}$
+    \end{cases}$$
 - In Tabular Form, for roll $2d2$, $X = n_{heads}$
 
 | x | 0 | 1 | 2 |
@@ -101,11 +100,11 @@ Probability Mass Function (pmf) [Discrete]
 | f(x) | 1/4 | 1/2 | 1/4 |
 
 Probability Density Function (pdf) [Continuous]
-- Example: $f(x) =
-\begin{cases}
+- Example of pdf:
+$$f(x) = \begin{cases}
     2x, & for\; 0 \leq x < 1 \\
     0, & otherwise
-\end{cases}$
+    \end{cases}$$
 - for any $f(x)$ representing a probability density function
 - $\int_{-\infty}^{\infty} f(x) dx = 1$ i.e. sum of probabilities is $1$
 - $P(a \leq X \leq b) = \int_{a}^{b} f(x) dx$ i.e. probability of $X$, where $X$ is an interval, is the integral of $f(x)$ in that interval
