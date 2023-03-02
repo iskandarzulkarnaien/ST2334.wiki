@@ -26,7 +26,7 @@ Counting Methods
 2) Addition Principle
    1) Suppose we can do $E$ using $k$ different procedures.
    2) Procedure $P_x$ has $n_x$ possible choices.
-   3) Suppose the "choices" do not overlap, we can perform $E$ in $x\sum\limits_{x=1}^{k} n_x$ ways.
+   3) Suppose the "choices" do not overlap, we can perform $E$ in $\sum\limits_{x=1}^{k} n_x$ ways.
 
 Permutations & Combinations
 
@@ -131,6 +131,28 @@ Probability Distribution General Remarks
    - $0 \leq F(x) \leq 1$
    - Discrete: $0 \leq f(x) \leq 1$
    - Continuous $f(x) \geq 0$, but not necessarily $f(x) \leq 1$
+
+Expectation (aka: Mean) and Variance
+- Expectation/Mean: $\rightarrow E(X) = \mu_X$
+- For Discrete: $E(X) = \sum\limits_{x_i \in R_X}x_i f(x_i)$ 
+- Continuous: $\mu_X = \int_{-\infty}^{\infty} xf(x)dx$
+
+Properties of Expectation
+1. $E(aX + b) = aE(x) + b$
+2. $E(X + Y) = E(X) + E(Y)$
+3. Let $g(\cdot)$ be an arbitrary function
+   1. For discrete: $E[g(X)] = \sum\limits_{x \in R_X} g(x)f(x)$
+   2. For continuous: $E[g(X)] = \int_{R_X} g(x)f(x)dx$
+
+Variance
+- Let $g(x) = (x - \mu_X)^2$ then $E[(g(X))]$ is **variance** for $X$
+- i.e. $\sigma_X^2 = V(X) = E(X - \mu_X)^2$
+- For discrete: $V(X) = \sum\limits_{x\in R_X}(x - \mu_X)^2 f(x)$
+- For continuous: $V(X) = \int_{R_X}(x - \mu_X)^2 f(x) dx$
+- $V(X) \geq 0\; \forall X \iff P(X = E(X)) = 1$ i.e. $X$ is a constant
+- For $a, b \in \mathbb{R}, V(aX+B) = a^2V(X)$
+- Alternative formula: $V(X) = E(X^2) - [E(X)]^2$
+- Standard Deviation: $\sigma_X = \sqrt{V(X)}$
 
 Miscellaneous:
 - Standard 52-card deck: 
