@@ -102,6 +102,7 @@ $$f(x) = \begin{cases}
 
 Probability Density Function (pdf) [Continuous]
 - Example of pdf:
+
 $$f(x) = \begin{cases}
     2x, & for\; 0 \leq x < 1 \\
     0, & otherwise
