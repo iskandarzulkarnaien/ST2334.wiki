@@ -89,6 +89,7 @@ Probability Distribution
 - Continuous: $R_x$ is an interval or collection of intervals
 
 Probability Mass Function (pmf) [Discrete]
+
 $$f(x) = \begin{cases}
     P(X = x), & for\; x \in R_x \\
     0, & for\; x \not\in R_x
