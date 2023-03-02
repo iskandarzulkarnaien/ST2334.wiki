@@ -75,7 +75,7 @@ Law of Total Probability
 
 Bayes Theorem
 - Let $A_1, \cdots, A_n$ be a partition of $S$. For any $B$ and $k = 1, \cdots, n$:
-- $P(A_k | B) = \frac{P(A_k \cap B)}{P(B)} = \frac{P(A_k)P(B|A_k)}{\sum_{i=1}^n P(B \cap A_i)} = \frac{P(A_k)P(B|A_k)}{\sum_{i=1}^n P(A_i)P(B|A_k)}$
+- $P(A_k | B) = \frac{P(A_k \cap B)}{P(B)} = \frac{P(A_k)P(B|A_k)}{\sum\limits_{i=1}^n P(B \cap A_i)} = \frac{P(A_k)P(B|A_k)}{\sum\limits_{i=1}^n P(A_i)P(B|A_k)}$
 - Special Case: $n =2 \rightarrow P(A|B) = \frac{P(A)P(B|A)}{P(A)P(B|A) + P(A')P(B|A')}$
 
 Chapter 2
