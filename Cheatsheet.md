@@ -68,7 +68,7 @@ Independence
 - Suppose $P(A) > 0, P(B) >0$. Mutually Exclusive $\implies A \not\perp B$
 
 Law of Total Probability
-- Partition: Given mutually exclusive $A_1,\cdots, A_n$ and $\bigcup_{i=1}^n Ai = S$, we call $A_1,\cdots, A_n$ a partition of $S$
+- Partition: Given mutually exclusive $A_1,\cdots, A_n$ and $\bigcup\limits_{i=1}^n Ai = S$, we call $A_1,\cdots, A_n$ a partition of $S$
 - For a partition $A_1, \cdots, A_n$ of $S$ and an event $B \implies$
   -  $P(B) = \sum\limits_{i = 1}^n P(B \cap A_i) = \sum\limits_{i = 1}^n P(A_i)P(B|A_i)$
 - Special Case: $P(B) = P(A)P(B|A) + P(A')P(B|A')$
