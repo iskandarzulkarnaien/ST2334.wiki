@@ -81,7 +81,7 @@ Bayes Theorem
 Chapter 2
 
 Random Variable
-- Function X, which maps every $s \in S$ to a real number. i.e. $X:S \mapsto \reals$
+- Function X, which maps every $s \in S$ to a real number. i.e. $X:S \mapsto \mathbb{R}$
 - Range Space: e.g. $R_x = \{0,1,2\}$ for roll $2d2$, $X = n_{heads}$
 
 Probability Distribution
