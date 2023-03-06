@@ -13,7 +13,7 @@ View Transformation
 - Rotation rotates the camera to the world axis
 - Multiply anything with $M_{view} \rightarrow$ camera frame
 - Deriving View Transformation Matrix
-- $$ M_{view} = \begin{bmatrix}
+- $$ M_{view} = \begin{bmatrix} \\
     u_x & u_y & u_z & 0 \\
     v_x & v_y & v_z & 0 \\
     n_x & n_y & n_z & 0 \\
