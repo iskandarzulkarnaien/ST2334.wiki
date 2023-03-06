@@ -13,15 +13,7 @@ View Transformation
 - Rotation rotates the camera to the world axis
 - Multiply anything with $M_{view} \rightarrow$ camera frame
 - Deriving View Transformation Matrix
-- $$M_{view} = \begin{bmatrix} u_x & u_y & u_z & 0 \\
-v_x & v_y & v_z & 0 \\
-n_x & n_y & n_z & 0 \\
-0 & 0 & 0 & 1 \end{bmatrix} \cdot \begin{bmatrix}
-1 & 0 & 0 & -e_x \\
-0 & 1 & 0 & -e_y \\
-0 & 0 & 1 & -e_z \\
-0 & 0 & 0 & 1 \end{bmatrix}$$
-- $[e_x, e_y, e_z]^T$ and $u, v, n$ are all specified wrt world space
+![image](https://user-images.githubusercontent.com/43085796/223020635-094ebb40-1fc0-489b-b0dd-f66cf6c0c885.png)
 
 Transformation of Normal Vectors
 - Normal transformation: $M_n = (M_t^{-1})^T$
@@ -31,7 +23,11 @@ Transformation of Normal Vectors
 Orthographic Projection Matrix
 - Translate view volume to origin
 - Scale the view volume to canonical view volume (NDC?)
-- [INSERT IMAGE: L2, S21]
+![image](https://user-images.githubusercontent.com/43085796/223020679-ce133576-cc25-4a90-a168-78e920c61751.png)
+![image](https://user-images.githubusercontent.com/43085796/223020693-d0b6961e-7cc5-453b-9967-a66309abc910.png)
+
+Perspective Projection Matrix
+![image](https://user-images.githubusercontent.com/43085796/223020722-d279914f-38fc-4bf1-995a-99bec4dcf651.png)
 
 Chapter 3: OpenGL Shading Language (GLSL)
 - [TODO: L3, entirety]
@@ -59,7 +55,7 @@ Multi-Pass Rendering
 - E.g. Reflection Mapping
 
 Using Framebuffer Data as Texture Image
-- [INSERT IMAGE: L6, S4]
+![image](https://user-images.githubusercontent.com/43085796/223020794-14f9c1c2-adbd-4880-a1cb-89976b9e6baf.png)
 
 Drawbacks and Limitations
 - Copy data from framebuffer to texture obj incur extra time
@@ -78,7 +74,12 @@ OpenGL FBO
     - Texture Images - Render to texture
     - Renderbuffer Images - Offscreen rendering
   - Many color attachment points allow multiple render targets (MRT)
-- [INSERT IMAGE: L6, S9]
+
+![image](https://user-images.githubusercontent.com/43085796/223020912-58274b6c-f683-4a4f-86af-c7f34481e792.png)
+![image](https://user-images.githubusercontent.com/43085796/223020930-0335a171-e9b5-46c3-a1f3-69a262b918ba.png)
+![image](https://user-images.githubusercontent.com/43085796/223020943-80f5dd07-8241-40db-9949-1521d8613ec0.png)
+![image](https://user-images.githubusercontent.com/43085796/223020958-ae6a9e85-6794-49bb-824a-cdb763b91afa.png)
+![image](https://user-images.githubusercontent.com/43085796/223020972-b96c6719-0cc2-4234-b726-8e6ef45752e3.png)
 
 Real Time Shadows
 - Shadow Volume
@@ -87,7 +88,7 @@ Real Time Shadows
 Shadow Volume
 - Occluder casts a shadow volume
 - Surface inside the shadow volume is shadowed
-- [INSERT IMAGE: L6, S22]
+![image](https://user-images.githubusercontent.com/43085796/223020868-daaa815a-8d14-4340-9037-c2359fbef622.png)
 - Implementation:
   - Stencil Buffer:
     - Use stencil buffer to count number of entries & exits into shadow volumes at each pixel
