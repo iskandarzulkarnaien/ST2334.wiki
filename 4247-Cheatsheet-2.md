@@ -14,14 +14,13 @@ View Transformation
 - Multiply anything with $M_{view} \rightarrow$ camera frame
 - Deriving View Transformation Matrix
 - $$M_{view} = \begin{bmatrix} u_x & u_y & u_z & 0 \\
-    v_x & v_y & v_z & 0 \\
-    n_x & n_y & n_z & 0 \\
-    0 & 0 & 0 & 1 \end{bmatrix} \cdot \begin{bmatrix}
-    1 & 0 & 0 & -e_x \\
-    0 & 1 & 0 & -e_y \\
-    0 & 0 & 1 & -e_z \\
-    0 & 0 & 0 & 1 \end{bmatrix}
-$$
+v_x & v_y & v_z & 0 \\
+n_x & n_y & n_z & 0 \\
+0 & 0 & 0 & 1 \end{bmatrix} \cdot \begin{bmatrix}
+1 & 0 & 0 & -e_x \\
+0 & 1 & 0 & -e_y \\
+0 & 0 & 1 & -e_z \\
+0 & 0 & 0 & 1 \end{bmatrix}$$
 - $[e_x, e_y, e_z]^T$ and $u, v, n$ are all specified wrt world space
 
 Transformation of Normal Vectors
