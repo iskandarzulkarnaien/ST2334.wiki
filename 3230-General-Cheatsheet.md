@@ -55,6 +55,5 @@ $$log(n)\begin{cases}
 \implies \cancel{\frac{T(2)}{2}} = \frac{T(1)}{1} + 1 \\
 \end{cases} \\
 \therefore \frac{T(n)}{n} = \frac{T(1)}{1} + log(n) \\
-\therefore T(n) = O(nlog(n))
-$$
+\therefore T(n) = O(nlog(n))$$
 - asdwa
