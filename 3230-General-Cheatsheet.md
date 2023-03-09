@@ -46,14 +46,15 @@ $$\therefore T(n) = \begin{cases}
 Telescoping Method
 - For any sequence $a_0, a_1, \dotsc, a_n, \sum\limits_{k = 0}^{n - 1}(a_k - a_{k+1}) = a_0 - a_n$
 - Example 1: $\sum\limits_{k=1}^{n-1} \frac{1}{k(k+1)} = \sum\limits_{k=1}^{n-1} (\frac{1}{k} - \frac{1}{k+1}) = 1 - \frac{1}{n}$
-- Example 2: $T(n) = 2T(n/2) + n$ \
-$log(n)\begin{cases}
+- Example 2: $T(n) = 2T(n/2) + n$ 
+$$log(n)\begin{cases}
 \implies \frac{T(n)}{n} = \cancel{\frac{T(n/2)}{n/2}} + 1 \\
 \implies \cancel{\frac{T(n/2)}{n/2}} = \cancel{\frac{T(n/4)}{n/4}} + 1 \\
 \implies \cancel{\frac{T(n/4)}{n/4}} = \cancel{\frac{T(n/8)}{n/8}} + 1 \\
 \implies \cdots \\
 \implies \cancel{\frac{T(2)}{2}} = \frac{T(1)}{1} + 1 \\
-\end{cases}$ \
-$\therefore \frac{T(n)}{n} = \frac{T(1)}{1} + log(n)$ \
-$\therefore T(n) = O(nlog(n))$
-- 
+\end{cases} \\
+\therefore \frac{T(n)}{n} = \frac{T(1)}{1} + log(n) \\
+\therefore T(n) = O(nlog(n))
+$$
+- asdwa
