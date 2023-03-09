@@ -51,7 +51,7 @@ $$log(n)\begin{cases} \implies \frac{T(n)}{n} = \cancel{\frac{T(n/2)}{n/2}} + 1 
 \implies \cancel{\frac{T(n/2)}{n/2}} = \cancel{\frac{T(n/4)}{n/4}} + 1 \\
 \implies \cancel{\frac{T(n/4)}{n/4}} = \cancel{\frac{T(n/8)}{n/8}} + 1 \\
 \implies \cdots \\
-\implies \cancel{\frac{T(2)}{2}} = \frac{T(1)}{1} + 1 \\
+\implies \cancel{\frac{T(2)}{2}} = \frac{T(1)}{1} + 1
 \end{cases}$$
 
 
