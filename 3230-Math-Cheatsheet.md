@@ -56,3 +56,4 @@ $E[X] = \frac{1}{p}$
 - Then $X$ follows a binomial distribution
 - $Pr{X = k} = \binom{n}{k}p^k q^{n-k}$<br>
 $E[X] = np$
+- where $\binom{n}{k} = \frac{n!}{k!(n-k)!}$
