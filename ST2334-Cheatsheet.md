@@ -1,7 +1,7 @@
 Chapter 1
 
 Event Operations:
-1) Union: $A \cup B = \{x:x \in A \;or\; x \in B\}$
+1) Union: $A \cup B = \lbrace x:x \in A \;or\; x \in B\rbrace$
 2) Intersection: TODO
 3) Complement: TODO
 
@@ -82,10 +82,10 @@ Chapter 2
 
 Random Variable
 - Function X, which maps every $s \in S$ to a real number. i.e. $X:S \mapsto \mathbb{R}$
-- Range Space: e.g. $R_x = \{0,1,2\}$ for roll $2d2$, $X = n_{heads}$
+- Range Space: e.g. $R_x = \lbrace 0,1,2\rbrace$ for roll $2d2$, $X = n_{heads}$
 
 Probability Distribution
-- Discrete: $R_x$ is finite or countable, e.g. $R_x = \{x_1, x_2, x_3, \cdots \}$
+- Discrete: $R_x$ is finite or countable, e.g. $R_x = \lbrace x_1, x_2, x_3, \cdots \rbrace$
 - Continuous: $R_x$ is an interval or collection of intervals
 
 Probability Mass Function (pmf) [Discrete]
