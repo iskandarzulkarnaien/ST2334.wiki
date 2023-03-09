@@ -14,7 +14,7 @@ Formal Definitions
 Limits
 - Refer to Math Cheatsheet Limits Section
 
-Properties [$X \in \lbrace O, \Theta, \Omega, o, \omega \rbrace$]
+Properties (where $X \in \lbrace O, \Theta, \Omega, o, \omega \rbrace$)
 - Transitivity
   - $f(n) = \Theta(g(n)) \And g(n) = \Theta(h(n)) \implies f(n) = \Theta(h(n))$
   - In general: $f(n) = X(g(n)) \And g(n) = X(h(n)) \implies f(n) = X(h(n))$
