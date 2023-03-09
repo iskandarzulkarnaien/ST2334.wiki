@@ -33,5 +33,5 @@ Analysis & Forming Recurrences
 
 | Runtime      | Step |
 | ----------- | ----------- |
-| $T(n)$      | `x = 4`{:.python}|
+| $T(n)$      | `x = 4`{:.language-python .highlight}|
 | Paragraph   | Text        |
