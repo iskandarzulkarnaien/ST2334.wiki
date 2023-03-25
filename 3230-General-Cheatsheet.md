@@ -59,4 +59,94 @@ $$log(n) \begin{cases} \implies \frac{T(n)}{n} = \cancel{\frac{T(n/2)}{n/2}} + 1
 $$\therefore \frac{T(n)}{n} = \frac{T(1)}{1} + log(n)$$
 
 $$\therefore T(n) = O(nlog(n))$$
-- asdwa
+- In general, we wish to express:<br>
+$T(n) = a^k\cdot T(\frac{n}{a}) + f(n)$ as $\frac{T(n)}{n^k} = \frac{T(\frac{n}{a})}{(\frac{n}{a})^k} + \frac{f(n)}{n^k}$
+
+Recursion Tree
+- Expand the tree, take $(\sum{leaves}) \times height$
+
+Master Theorem
+- Given $T(n) = aT(n/b) + f(n)$
+- Case 1: $
+\\ f(n) = O(n^{log_ba-\epsilon}), \; \epsilon > 0
+\\ T(n) = \Theta(n^{log_ba})
+$
+- Case 2: $
+\\ f(n) = \Theta(n^{log_ba}log^kn), \; k \geq 0
+\\ T(n) = \Theta(n^{log_ba}log^{k+1}n)
+$
+- Case 3: $
+\\ f(n) = \Omega(n^{log_ba+\epsilon}), \; \epsilon > 0
+\\ \text{Reg Cond: } af(n/b) \leq cf(n), \; c < 1
+\\ T(n) = \Theta(f(n))
+$
+
+Substitution Method (Optional?)
+- Guess the form of the solution
+- Verify by induction
+
+## L03 - Proof of Correctness and Divide-and-Conquer
+
+Correctness of Iterative Algorithm
+- Find a loop invariant
+  - True at the beginning of an iteration
+  - Remains true at the beginning of next iteration
+- Proving using invariant
+  - Initialization: The invariant is true before the first iteration of the loop
+  - Maintenance: If the invariant is true before an iteration, it remains true before the next iteration
+  - Termination: When the algorithm terminates, the invariant provides a useful property for showing correctness
+
+Correctness of Recursive Algorithm
+- Use Mathematical Induction
+- Base Case:
+  - Given case xyz,
+  - Algorithm correctly returns {expected result}
+- Inductive Step
+  - By strong induction, we assume Algorithm returns correct value for all {conditions}
+  - Explain algorithm and how it returns {expected results}
+
+Divide and Conquer
+- Given $T(n) = aT(n/b) + f(n)$
+  - $a$: Num sub-problems [Divide]
+  - $n/b$: Sub-problem size [Conquer]
+  - $f(n)$: Time to divide and combine [Combine]
+
+## L04 Divide-and-Conquer and Sorting
+
+Strassen's Algorithm
+- TO BE ADDED
+
+Time Complexity of Comparison Sort
+- TO BE ADDED
+- $\Omega(nlogn)$ is the lower bound for comparison sort
+
+Counting Sort
+- TO BE ADDED
+- If $k = O(n)$, then counting sort runs in $\Theta(n)$ time
+
+Radix Sort
+- Sort on least-significant digit first
+- Use auxiliary stable sort
+- Counting sort takes $\Theta(n+k)$ to sort $n$ elements from $1$ to $k$
+- If each $b$-bit word is broken into $r$-bit pieces, each pass of counting sort takes $\Theta(n + 2^r)$ time ($2^r$ is num of possible numbers in $r$ bits (i.e. $k$))
+- There are $b/r$ passes
+- Therefore: $T(n, b) = \Theta(\frac{b}{r}(n + 2^r))$
+- Choose $r$ to minimize $T(n,b)$
+- Increasing $r$ means fewer passes, but as $r > log n$, time grows exponentially in $r$
+- Choosing $r = logn$ implies $T(n, b) = \Theta(bn/logn)$
+- For num in range: $[0, n^d-1]$, we have $b = dlogn \implies$ radix sort runs in $\Theta(dn)$ time
+
+## L05 - Sorting and Randomized Algorithms
+
+Analysis of Quicksort
+???
+
+## L06 - Randomized Algorithms and Order Statistics
+
+Randomized Algorithms
+- Las Vegas
+  - Output is always correct
+  - Running time is a random variable
+- Monte Carlo
+  - Output may be incorrect with some small probability
+  - Running time is deterministic
