@@ -171,8 +171,8 @@ Discrete 2D Random Variables
     4. Let $A \subset R_{X,Y}$, then $P((X, Y) \in A) = \sum\sum_{(x,y) \in A}f_{X,Y}(x, y)$
 
 Continuous 2D Random Variables
-- $(X(s), Y(s)) \in \reals^2$
-- PDF: $P((X, Y) \in D) = \int\int_{(x,y) \in D}f_{X,Y}(x,y)dydx$ for any $D \subset \reals^2$
+- $(X(s), Y(s)) \in \mathbb{R}^2$
+- PDF: $P((X, Y) \in D) = \int\int_{(x,y) \in D}f_{X,Y}(x,y)dydx$ for any $D \subset \mathbb{R}^2$
 - Specifically: $P(a \leq X \leq b, c \leq Y \leq d) = \int_a^b\int_c^df_{X,Y}(x,y)dydx$
 - Properties
     1. $f_{X,Y}(x,y) \geq 0 \forall (x,y) \in R_{X,Y}$
@@ -198,9 +198,9 @@ Independent Random Variables
 - i.e. $X \perp Y \iff f_{X,Y}(x,y) = f_X(x)f_Y(y) > 0$
 - $\therefore R_{X,Y} = \lbrace (x,y) | x \in R_X; y \in R_Y \rbrace = R_X \times R_Y$
 - Properties
-    1. For $A \subset \reals, B \subset \reals$ and $X \in A, Y \in B$ and $A \perp B$
+    1. For $A \subset \mathbb{R}, B \subset \mathbb{R}$ and $X \in A, Y \in B$ and $A \perp B$
         - $P(X \in A; Y \in B) = P(X \in A)P(Y \in B)$
-        - Additionally, $\forall x,y \in \reals$, $P(X \leq x; Y \leq y) = P(X \leq x)P(Y \leq y)$
+        - Additionally, $\forall x,y \in \mathbb{R}$, $P(X \leq x; Y \leq y) = P(X \leq x)P(Y \leq y)$
     2. For arbitrary functions $g_1$, $g_2$: $g_1(X) \perp g_2(Y)$
         - e.g.: $X^2 \perp Y, sin(X) \perp cos(Y), e^X \perp log(Y)$
     3. If $X \perp Y$:
