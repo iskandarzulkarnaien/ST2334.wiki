@@ -150,3 +150,30 @@ Randomized Algorithms
 - Monte Carlo
   - Output may be incorrect with some small probability
   - Running time is deterministic
+
+## L07 - Amortized Analysis
+
+Aggregate Method
+- $\frac{Total Cost}{Num Operations}$
+
+Accounting Method
+- For each operation $i$, charge a price $c(i)$
+- This price is used to pay for the cost of the operation, at a rate of $1 per 1 unit of work
+- Any additional money gained that exceeds the cost of the operation, is stored in the bank
+- The bank's "savings" are used to pay for more expensive operations further down the line
+- Invariant: **Bank balance must never be negative**
+- Example: Binary Increment
+    - In the case of overflow, we must reset X bits to 0 simply to set one bit to 1 (this is the expensive case)
+    - We charge $2 for each $0 \to 1$
+        - $1 pays for the bit setting
+        - $1 is saved in the bank
+    - Observation: For every '1' bit, $1 is saved in the bank
+    - When expensive case is encountered, each $1 saved in the bank is used to offset the cost of $1 \to 0$.
+    - Thus, the expensive operation has an amortized cost of $O(1)$
+
+Potential Method
+1. Define a potential function that assigns a numeric value to the current state of the data structure or system.
+2. Define the amortized cost of an operation as the sum of its actual cost and the change in potential that results from the operation.
+3. Show that the potential function is always non-negative and that the potential never decreases.
+4. Show that the amortized cost of a sequence of operations is an upper bound on the actual cost of the sequence.
+
